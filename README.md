@@ -10,6 +10,11 @@
 
 <p align="center"><em>Smart AI offline/online voice-control development board</em></p>
 
+<p align="center">
+  <a href="https://github.com/Ai-Thinker-AiPi/AiPi-PalChatV3"><img src="docs/badge-source-en.svg" alt="Source Code"></a>
+  <a href="https://docs.ai-thinker.com/en/aipi-palchatv3/"><img src="docs/badge-docs-en.svg" alt="Official Docs"></a>
+</p>
+
 ---
 
 **One board, three paths: offline wake-up, Baidu RTC cloud conversation and device control.** AiPi-PalChatV3 integrates the main controller, voice chip, audio, cloud platform and power supply on a single board.

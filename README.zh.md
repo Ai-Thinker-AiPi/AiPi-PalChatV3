@@ -10,6 +10,11 @@
 
 <p align="center"><em>智能 AI 离在线语音控制开发板</em></p>
 
+<p align="center">
+  <a href="https://github.com/Ai-Thinker-AiPi/AiPi-PalChatV3"><img src="docs/badge-source-zh.svg" alt="开源工程"></a>
+  <a href="https://docs.ai-thinker.com/aipi-palchatv3/"><img src="docs/badge-docs-zh.svg" alt="官方文档"></a>
+</p>
+
 ---
 
 **一块板打通离线唤醒、百度 RTC 云端对话与设备控制。** AiPi-PalChatV3 将主控、语音芯片、音频、云平台与电源集成在同一块板卡上。
