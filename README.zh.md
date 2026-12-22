@@ -144,6 +144,8 @@ AiPi-PalChatV3/
 ├─ Ai-Thinker-WiFi-BaiduRTC/          固件子模块
 ├─ Ai-Thinker-PalChatV3-AIoT-Board/   扩展板子模块
 ├─ docs/                              README 使用的图片
+├─ ProPrj_AiPi-PalChatV3 — 离在线语音控制开发板_2026-12-22.epro2
+│                                     EasyEDA Pro 工程文件
 ├─ .gitmodules
 ├─ LICENSE
 ├─ README.md                          英文
@@ -159,6 +161,7 @@ AiPi-PalChatV3/
 | 固件源码（子模块 `Ai-Thinker-WiFi-BaiduRTC/`） | [Ai-Thinker-AIoT / Ai-Thinker-WiFi-BaiduRTC](https://github.com/Ai-Thinker-AIoT/Ai-Thinker-WiFi-BaiduRTC) |
 | 扩展板源码（子模块 `Ai-Thinker-PalChatV3-AIoT-Board/`） | [Ai-Thinker-AIoT / Ai-Thinker-PalChatV3-AIoT-Board](https://github.com/Ai-Thinker-AIoT/Ai-Thinker-PalChatV3-AIoT-Board) |
 | emMCP 库 | [Ai-Thinker-AIoT / emMCP](https://docs.ai-thinker.com/uart_mcp/emMCP.html) |
+| EasyEDA Pro 本地工程 | [ProPrj_AiPi-PalChatV3 — 离在线语音控制开发板_2026-12-22.epro2](<./ProPrj_AiPi-PalChatV3 — 离在线语音控制开发板_2026-12-22.epro2>) |
 
 **子模块使用。** 克隆本仓库时一并拉取子模块：
 

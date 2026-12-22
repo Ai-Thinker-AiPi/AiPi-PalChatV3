@@ -144,6 +144,8 @@ AiPi-PalChatV3/
 ├─ Ai-Thinker-WiFi-BaiduRTC/          firmware submodule
 ├─ Ai-Thinker-PalChatV3-AIoT-Board/   extension board submodule
 ├─ docs/                              images used by the READMEs
+├─ ProPrj_AiPi-PalChatV3 — 离在线语音控制开发板_2026-12-22.epro2
+│                                     EasyEDA Pro project file
 ├─ .gitmodules
 ├─ LICENSE
 ├─ README.md                          English
@@ -159,6 +161,7 @@ The firmware and extension-board directories are git submodules pinned to commit
 | Firmware source (submodule `Ai-Thinker-WiFi-BaiduRTC/`) | [Ai-Thinker-AIoT / Ai-Thinker-WiFi-BaiduRTC](https://github.com/Ai-Thinker-AIoT/Ai-Thinker-WiFi-BaiduRTC) |
 | Extension board source (submodule `Ai-Thinker-PalChatV3-AIoT-Board/`) | [Ai-Thinker-AIoT / Ai-Thinker-PalChatV3-AIoT-Board](https://github.com/Ai-Thinker-AIoT/Ai-Thinker-PalChatV3-AIoT-Board) |
 | emMCP library | [Ai-Thinker-AIoT / emMCP](https://docs.ai-thinker.com/uart_mcp/emMCP.html) |
+| EasyEDA Pro project | [ProPrj_AiPi-PalChatV3 — 离在线语音控制开发板_2026-12-22.epro2](<./ProPrj_AiPi-PalChatV3 — 离在线语音控制开发板_2026-12-22.epro2>) |
 
 **Submodule usage.** Clone the repository together with its submodules:
 
