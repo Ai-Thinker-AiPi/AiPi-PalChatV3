@@ -1,0 +1,6 @@
+[submodule "Ai-Thinker-WiFi-BaiduRTC"]
+	path = Ai-Thinker-WiFi-BaiduRTC
+	url = https://github.com/Ai-Thinker-AIoT/Ai-Thinker-WiFi-BaiduRTC.git
+[submodule "Ai-Thinker-PalChatV3-AIoT-Board"]
+	path = Ai-Thinker-PalChatV3-AIoT-Board
+	url = https://github.com/Ai-Thinker-AIoT/Ai-Thinker-PalChatV3-AIoT-Board.git
