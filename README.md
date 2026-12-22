@@ -1,211 +1,164 @@
-<div style="margin:0 0 40px 0">
-<div style="display:flex;align-items:center;gap:12px;margin:0 0 18px 0"><span style="display:inline-block;padding:4px 10px;border-radius:5px;background:#14181F;color:#E3C27A;font-size:12px;font-weight:700;letter-spacing:1.5px;font-family:ui-monospace,monospace">CH.01</span><h2 id="1-项目简介" style="margin:0;padding:0;border:none;color:#14181F;font-size:26px;line-height:1.3;font-weight:800">项目简介</h2></div>
-<p style="margin:0 0 24px 0;color:#485160;font-size:15px;line-height:1.8">AiPi-PalChatV3 是一块智能 AI 离在线语音控制开发板，主控、语音芯片、音频、云平台与电源集成在同一块板卡上，打通离线唤醒、百度RTC云平台云端对话与设备控制三条链路。</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin:0 0 26px 0">
-<div style="border-top:3px solid #8A5608;padding-top:12px"><div style="color:#14181F;font-size:16px;font-weight:700;margin:0 0 6px 0">离线可用</div><div style="color:#485160;font-size:14px;line-height:1.75">41 条本地词条，命中即进入控制，不依赖网络。</div></div>
-<div style="border-top:3px solid #1748A6;padding-top:12px"><div style="color:#14181F;font-size:16px;font-weight:700;margin:0 0 6px 0">联网对话</div><div style="color:#485160;font-size:14px;line-height:1.75">整句交给云端理解，可带参数调节、可查询状态。</div></div>
-<div style="border-top:3px solid #14181F;padding-top:12px"><div style="color:#14181F;font-size:16px;font-weight:700;margin:0 0 6px 0">二次开发</div><div style="color:#485160;font-size:14px;line-height:1.75">主控为 <code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">Ai-M64P-32S</code>，常用 IO 已引出，可直接开发。</div></div>
-</div>
-<img src="https://image.lceda.cn/oshwhub/pullImage/1c741f90aed64647b9b5f5eaec014709.png" alt="图 1 词表构成" style="width:100%;display:block;box-sizing:border-box;border:1px solid #E3E6EB;border-radius:8px;margin:0 0 10px 0" />
-<p style="margin:0 0 26px 0;text-align:center;color:#485160;font-size:13px;line-height:1.7">图 1　离线词表构成：41 条识别词拆为唤醒词、配网词与 39 条控制词，控制词覆盖 12 类设备</p>
-</div>
-<div style="margin:0 0 40px 0">
-<div style="display:flex;align-items:center;gap:12px;margin:0 0 18px 0"><span style="display:inline-block;padding:4px 10px;border-radius:5px;background:#14181F;color:#E3C27A;font-size:12px;font-weight:700;letter-spacing:1.5px;font-family:ui-monospace,monospace">CH.02</span><h2 id="2-硬件概览" style="margin:0;padding:0;border:none;color:#14181F;font-size:26px;line-height:1.3;font-weight:800">硬件概览</h2></div>
-<img src="https://image.lceda.cn/oshwhub/pullImage/30cee0c22a5a4725b7b111845e0fb061.png" alt="图 2 尺寸标注图" style="width:100%;display:block;box-sizing:border-box;border:1px solid #E3E6EB;border-radius:8px;margin:0 0 10px 0" />
-<p style="margin:0 0 26px 0;text-align:center;color:#485160;font-size:13px;line-height:1.7">图 2　AiPi-PalChatV3 尺寸标注图</p>
-<div style="overflow-x:auto;margin:0 0 10px 0">
-<div style="display:grid;grid-template-columns:150px 1fr;gap:0;background:#FFFFFF;border:1px solid #E3E6EB;border-radius:8px;overflow:hidden;min-width:520px">
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">项目</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;box-sizing:border-box">内容</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">核心</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box"><code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">Ai-M64P-32S</code>，Wi-Fi 6 / BLE 5.3</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">语音</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box"><code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">VB7014</code> 语音芯片</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">音频</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box"><code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">NS4150C</code> 功放、3.5mm 音频座、扬声器/麦克风接线座</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">电源</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">Type-C 供电、锂电池供电、<code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">TP5400</code> 充电管理、<code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">TPS2116</code> 电源切换</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-right:1px solid #E3E6EB;box-sizing:border-box">交互与扩展</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;box-sizing:border-box">BOOT/RST 按键、电源开关、电源与充电指示灯、2×4 调试座、40P 扩展排针、功能拓展 Type-C、IPEX 天线座</div>
-</div></div>
-<h3 style="margin:26px 0 12px 0;padding:0;color:#14181F;font-size:18px;line-height:1.4;font-weight:700">主控模组：Ai-M64P-32S</h3>
-<p style="margin:0 0 18px 0;color:#485160;font-size:15px;line-height:1.8">板上的主控是安信可最新推出的 Ai-M64 系列模组 Ai-M64P-32S，搭载 <code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">BL616CL</code> 芯片，离线词条动作响应、联网对话与外设控制都跑在这颗主控上。</p>
-<div style="overflow-x:auto;margin:0 0 10px 0">
-<div style="display:grid;grid-template-columns:130px 1fr;gap:0;background:#FFFFFF;border:1px solid #E3E6EB;border-radius:8px;overflow:hidden;min-width:460px">
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">项目</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;box-sizing:border-box">参数</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">芯片</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box"><code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">BL616CL</code></div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">无线</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">Wi-Fi 802.11 b/g/n/ax（Wi-Fi 6）+ BLE 5.3</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">CPU</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">32 位 RISC-V，320MHz，带 FPU / DSP</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">Flash</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">4 MB</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">PSRAM</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">4 MB</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">SRAM</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">388KB</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">封装</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">SMD-40，25.5 × 18 × 3.1 mm</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">接口</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">GPIO / UART / I2C / SPI / PWM / ADC / I2S / USB2.0</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-right:1px solid #E3E6EB;box-sizing:border-box">低功耗</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;box-sizing:border-box">DTIM10 待机 90μA</div>
-</div></div>
-<p style="margin:8px 0 24px 0;color:#485160;font-size:13px;line-height:1.7;font-family:ui-monospace,monospace">完整参数见 <a href="https://docs.ai-thinker.com/ai_m64/" target="_blank" rel="noopener" style="color:#1748A6;font-weight:700">安信可文档中心 · Ai-M64 系列模组专题</a>；封装尺寸以规格书为准。</p>
-<img src="https://image.lceda.cn/oshwhub/pullImage/850125f8b4c84f8f88b96cb0eecb9fbe.png" alt="图 3 资源标注图" style="width:100%;display:block;box-sizing:border-box;border:1px solid #E3E6EB;border-radius:8px;margin:0 0 10px 0" />
-<p style="margin:0 0 26px 0;text-align:center;color:#485160;font-size:13px;line-height:1.7">图 3　AiPi-PalChatV3-资源标注图</p>
-</div>
-<div style="margin:0 0 40px 0">
-<div style="display:flex;align-items:center;gap:12px;margin:0 0 18px 0"><span style="display:inline-block;padding:4px 10px;border-radius:5px;background:#14181F;color:#E3C27A;font-size:12px;font-weight:700;letter-spacing:1.5px;font-family:ui-monospace,monospace">CH.03</span><h2 id="3-硬件资源" style="margin:0;padding:0;border:none;color:#14181F;font-size:26px;line-height:1.3;font-weight:800">硬件资源</h2></div>
-<div style="overflow-x:auto;margin:0 0 10px 0">
-<div style="display:grid;grid-template-columns:170px 1fr 1fr;gap:0;background:#FFFFFF;border:1px solid #E3E6EB;border-radius:8px;overflow:hidden;min-width:640px">
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">资源 / 接口</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">能接什么</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;box-sizing:border-box">对应场景</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">40P 扩展排针</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">常用 IO（GPIO / I2C / SPI / UART / PWM / ADC）</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">继电器、传感器、屏幕、电机</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">Type-C 供电口</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">供电</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">烧录、调试</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">功能拓展 Type-C</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">USB 主机</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">外接 USB 设备</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">3.5mm 音频座</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">耳机或外接音箱</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">听音、音频调试</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">扬声器/麦克风接线座</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">扬声器、麦克风</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">对话、播报</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">锂电池供电</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">外接锂电池</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">移动便携场景</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-right:1px solid #E3E6EB;box-sizing:border-box">2×4 调试座</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-right:1px solid #E3E6EB;box-sizing:border-box">串口 / 烧录 / 调试</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;box-sizing:border-box">二次开发、日志</div>
-</div></div>
-<img src="https://image.lceda.cn/oshwhub/pullImage/ef5152a25f9c47d5b495baf42d40396d.png" alt="图 4 40P 引脚图" style="width:100%;display:block;box-sizing:border-box;border:1px solid #E3E6EB;border-radius:8px;margin:0 0 10px 0" />
-<p style="margin:0 0 26px 0;text-align:center;color:#485160;font-size:13px;line-height:1.7">图 4　40P 扩展排针引脚图</p>
-</div>
-<div style="margin:0 0 40px 0">
-<div style="display:flex;align-items:center;gap:12px;margin:0 0 18px 0"><span style="display:inline-block;padding:4px 10px;border-radius:5px;background:#14181F;color:#E3C27A;font-size:12px;font-weight:700;letter-spacing:1.5px;font-family:ui-monospace,monospace">CH.04</span><h2 id="4-应用场景示例" style="margin:0;padding:0;border:none;color:#14181F;font-size:26px;line-height:1.3;font-weight:800">应用场景示例</h2></div>
-<div style="overflow-x:auto;margin:0 0 10px 0">
-<div style="display:grid;grid-template-columns:110px 1fr 1fr;gap:0;background:#FFFFFF;border:1px solid #E3E6EB;border-radius:8px;overflow:hidden;min-width:620px">
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">设备</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">离线 · 本地词条</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;box-sizing:border-box">联网 · 云端理解</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">灯</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box"><code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">打开灯光</code> / <code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">关闭灯光</code></div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">把灯打开 / 关掉灯光</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">空调</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box"><code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">打开空调</code> / <code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">关闭空调</code> / <code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">制冷模式</code> / <code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">制热模式</code></div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">帮我把空调打开/空调关闭</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">窗帘</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box"><code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">打开窗帘</code> / <code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">关闭窗帘</code></div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">把窗帘打开 / 窗帘关闭</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-right:1px solid #E3E6EB;box-sizing:border-box">插座</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-right:1px solid #E3E6EB;box-sizing:border-box"><code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">打开插座</code></div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;box-sizing:border-box">把插座关掉</div>
-</div></div>
-<h3 style="margin:26px 0 12px 0;padding:0;color:#14181F;font-size:18px;line-height:1.4;font-weight:700">联网多出来可控项</h3>
-<div style="overflow-x:auto;margin:0 0 10px 0">
-<div style="display:grid;grid-template-columns:130px 1fr 1fr;gap:0;background:#FFFFFF;border:1px solid #E3E6EB;border-radius:8px;overflow:hidden;min-width:620px">
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">能力</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">怎么说</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;box-sizing:border-box">范围</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">带参数调节</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">把空调调到 26 度</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">空调 16–30 度、音量 0–100、风扇 1–5 档</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">查询状态</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">灯是不是开着、空调现在多少度</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">设备当前状态</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-right:1px solid #E3E6EB;box-sizing:border-box">自然表述</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-right:1px solid #E3E6EB;box-sizing:border-box">置于桌面，可连续追问、闲聊</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;box-sizing:border-box">天气、故事、音乐</div>
-</div></div>
-<img src="https://image.lceda.cn/oshwhub/pullImage/d2648108f83b4afd9c37c768d9e847fc.png" alt="图 5 系统框图" style="width:100%;display:block;box-sizing:border-box;border:1px solid #E3E6EB;border-radius:8px;margin:0 0 10px 0" />
-<p style="margin:0 0 26px 0;text-align:center;color:#485160;font-size:13px;line-height:1.7">图 5　离在线语音控制链路示意图</p>
-</div>
-<div style="margin:0 0 40px 0">
-<div style="display:flex;align-items:center;gap:12px;margin:0 0 18px 0"><span style="display:inline-block;padding:4px 10px;border-radius:5px;background:#14181F;color:#E3C27A;font-size:12px;font-weight:700;letter-spacing:1.5px;font-family:ui-monospace,monospace">CH.05</span><h2 id="5-二次开发与外设接入" style="margin:0;padding:0;border:none;color:#14181F;font-size:26px;line-height:1.3;font-weight:800">二次开发与外设接入</h2></div>
-<p style="margin:0 0 18px 0;color:#485160;font-size:15px;line-height:1.8">板上的主控 <code style="background:#F6F8FA;color:#14181F;padding:2px 6px;border-radius:4px;font-size:13px;font-family:ui-monospace,monospace">Ai-M64P-32S</code> 已把常用 IO 引出到 40P 扩展排针，继电器、传感器、电机、屏幕可以直接接在主控引脚上，由板子自己完成听懂与驱动，控制逻辑写在主控固件里。</p>
-<div style="display:flex;gap:14px;align-items:baseline;padding:12px 16px;border-left:3px solid #1748A6;background:#F6F8FA;margin:0 0 10px 0"><span style="color:#14181F;font-size:14px;font-weight:700;white-space:nowrap">主控直驱</span><span style="color:#485160;font-size:14px;line-height:1.75">省掉一颗 MCU 的成本与资源占用；链路短，命中词条或意图后立即执行，控制逻辑与语音跑在同一颗主控上。</span></div>
-<p style="margin:0 0 14px 0;color:#485160;font-size:15px;line-height:1.8">如果你的项目里已经有成熟的 MCU 控制方案时，也可不必改动原有控制逻辑。板子把识别到的意图转化成控制指令经串口下发过去，由你的 MCU 驱动外设并回传状态，语音侧不需要重新调试。</p>
-<div style="display:flex;gap:14px;align-items:baseline;padding:12px 16px;border-left:3px solid #E3E6EB;background:#F6F8FA;margin:0 0 24px 0"><span style="color:#14181F;font-size:14px;font-weight:700;white-space:nowrap">接入你的 MCU</span><span style="color:#485160;font-size:14px;line-height:1.75">原有控制逻辑不用重写，语音侧不用重新调试，已有方案平滑升级。</span></div>
-<h3 style="margin:26px 0 12px 0;padding:0;color:#14181F;font-size:18px;line-height:1.4;font-weight:700">接入你的 MCU：emMCP</h3>
-<img src="https://image.lceda.cn/oshwhub/pullImage/2c00e479275746ef9fec7deb541e7828.png" alt="图 6 emMCP 原理简图" style="width:100%;display:block;box-sizing:border-box;border:1px solid #E3E6EB;border-radius:8px;margin:0 0 10px 0" />
-<p style="margin:0 0 26px 0;text-align:center;color:#485160;font-size:13px;line-height:1.7">图 6　emMCP原理简图</p>
-<p style="margin:0 0 10px 0;color:#485160;font-size:15px;line-height:1.8">AiPi-PalChatV3→ 你的 MCU，意图识别完成后串口下发控制指令</p>
-<div style="background:#F6F8FA;border:1px solid #E3E6EB;border-radius:8px;padding:16px 18px;margin:0 0 18px 0;font-family:ui-monospace,monospace;font-size:13px;line-height:1.9;color:#14181F;overflow-x:auto">
-<span style="color:#8A5608">{</span><br />
-<span style="color:#14181F">  "role": "AI board",</span><br />
-<span style="color:#14181F">  "msgType": "mcp_set",</span><br />
-<span style="color:#14181F">  "tools": "air_conditioner",</span><br />
-<span style="color:#14181F">  "data": { "cmd": "temp_up", "cmd_id": 6 }</span><br />
-<span style="color:#8A5608">}</span><br />
-</div>
-<p style="margin:8px 0 20px 0;color:#485160;font-size:13px;line-height:1.7;font-family:ui-monospace,monospace">其中tools 为设备名，data.cmd 为动作，data.cmd_id 为命令编号，便于日志与校验。</p>
-<p style="margin:0 0 10px 0;color:#485160;font-size:15px;line-height:1.8">你的 MCU →AiPi-PalChatV3，回传执行结果</p>
-<div style="background:#F6F8FA;border:1px solid #E3E6EB;border-radius:8px;padding:16px 18px;margin:0 0 18px 0;font-family:ui-monospace,monospace;font-size:13px;line-height:1.9;color:#14181F;overflow-x:auto">
-<span>mcp-responsive {"role":"MCU","msgType":"status","data":"true"}</span><br />
-</div>
-<div style="overflow-x:auto;margin:0 0 10px 0">
-<div style="display:grid;grid-template-columns:150px 1fr;gap:0;background:#FFFFFF;border:1px solid #E3E6EB;border-radius:8px;overflow:hidden;min-width:460px">
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">应答情况</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;box-sizing:border-box">板子动作</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">data 为 true</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">播报确认</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">data 为 false</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box">播报失败提示</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-right:1px solid #E3E6EB;box-sizing:border-box">5 秒内无应答</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;box-sizing:border-box">按超时处理，播报失败提示</div>
-</div></div>
-</div>
-<div style="margin:0 0 40px 0">
-<div style="display:flex;align-items:center;gap:12px;margin:0 0 18px 0"><span style="display:inline-block;padding:4px 10px;border-radius:5px;background:#14181F;color:#E3C27A;font-size:12px;font-weight:700;letter-spacing:1.5px;font-family:ui-monospace,monospace">CH.06</span><h2 id="6-软件与配网" style="margin:0;padding:0;border:none;color:#14181F;font-size:26px;line-height:1.3;font-weight:800">软件与配网</h2></div>
-<img src="https://image.lceda.cn/oshwhub/pullImage/766eed445eff4854b4479fa949d43b1a.png" alt="图 7 配网流程" style="width:100%;display:block;box-sizing:border-box;border:1px solid #E3E6EB;border-radius:8px;margin:0 0 10px 0" />
-<p style="margin:0 0 26px 0;text-align:center;color:#485160;font-size:13px;line-height:1.7">图 7　配网过程示意图</p>
-</div>
-<div style="margin:0 0 40px 0">
-<div style="display:flex;align-items:center;gap:12px;margin:0 0 18px 0"><span style="display:inline-block;padding:4px 10px;border-radius:5px;background:#14181F;color:#E3C27A;font-size:12px;font-weight:700;letter-spacing:1.5px;font-family:ui-monospace,monospace">CH.07</span><h2 id="7-开源资料" style="margin:0;padding:0;border:none;color:#14181F;font-size:26px;line-height:1.3;font-weight:800">开源资料</h2></div>
-<div style="overflow-x:auto;margin:0 0 10px 0">
-<div style="display:grid;grid-template-columns:130px 1fr;gap:0;background:#FFFFFF;border:1px solid #E3E6EB;border-radius:8px;overflow:hidden;min-width:460px">
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">项目</div>
-<div style="background:#14181F;color:#FFFFFF;padding:10px 14px;font-size:13px;font-weight:700;letter-spacing:0.5px;border-bottom:1px solid #E3E6EB;box-sizing:border-box">内容</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-bottom:1px solid #E3E6EB;border-right:1px solid #E3E6EB;box-sizing:border-box">固件仓库</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;border-bottom:1px solid #E3E6EB;box-sizing:border-box"><a href="https://github.com/Ai-Thinker-AIoT/Ai-Thinker-WiFi-BaiduRTC" target="_blank" rel="noopener" style="color:#1748A6;font-weight:700">Ai-Thinker-AIoT / Ai-Thinker-WiFi-BaiduRTC ↗</a></div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#14181F;font-weight:700;border-right:1px solid #E3E6EB;box-sizing:border-box">emMCP 库</div>
-<div style="background:#FFFFFF;padding:11px 14px;font-size:14px;line-height:1.7;color:#485160;font-weight:400;box-sizing:border-box"><a href="https://docs.ai-thinker.com/uart_mcp/emMCP.html" target="_blank" rel="noopener" style="color:#1748A6;font-weight:700">Ai-Thinker-AIoT / emMCP ↗</a></div>
-</div></div>
-<div style="background:#F6F8FA;border:1px solid #E3E6EB;border-radius:8px;padding:16px 18px;margin:0 0 18px 0;font-family:ui-monospace,monospace;font-size:13px;line-height:1.9;color:#14181F;overflow-x:auto">
-<span style="color:#8A5608">$</span><br />
-<span style="color:#14181F">git clone https://github.com/Ai-Thinker-AIoT/Ai-Thinker-WiFi-BaiduRTC.git</span><br />
-</div>
-</div>
+# AiPi-PalChatV3
 
----
+**Smart AI offline/online voice-control development board**
 
-## 源码
+**English** | [简体中文](README.zh.md)
 
-本仓库以子模块形式收录以下两份源码：
+## Project overview
 
-| 子模块目录 | 内容 | 上游仓库 |
+AiPi-PalChatV3 is a smart AI voice-control development board that works both offline and online. Its main controller, voice chip, audio, cloud platform and power supply are integrated on a single board, bringing together offline wake-up, cloud conversation via Baidu RTC, and device control.
+
+- **Offline ready**: 41 local voice phrases, with a match triggering control immediately without a network connection.
+- **Cloud conversation**: Full sentences are understood in the cloud, with support for parameter adjustment and state queries.
+- **Developer friendly**: The main controller is an `Ai-M64P-32S`, with commonly used IOs broken out for direct development.
+
+![Figure 1 Vocabulary composition](https://image.lceda.cn/oshwhub/pullImage/1c741f90aed64647b9b5f5eaec014709.png)
+
+*Figure 1　Offline vocabulary composition: the 41 recognition phrases consist of a wake word, a network-provisioning phrase and 39 control commands; the control commands cover 12 device types*
+
+## Hardware overview
+
+![Figure 2 Dimensions](https://image.lceda.cn/oshwhub/pullImage/30cee0c22a5a4725b7b111845e0fb061.png)
+
+*Figure 2　AiPi-PalChatV3 dimensions*
+
+| Item | Details |
+| --- | --- |
+| Core | `Ai-M64P-32S`, Wi-Fi 6 / BLE 5.3 |
+| Voice | `VB7014` voice chip |
+| Audio | `NS4150C` power amplifier, 3.5mm audio jack, speaker/microphone connectors |
+| Power | Type-C and lithium-battery power, `TP5400` charge management, `TPS2116` power-source selection |
+| Interfaces and expansion | BOOT/RST buttons, power switch, power and charging indicator LEDs, 2×4 debug header, 40P expansion header, function-expansion Type-C port, IPEX antenna connector |
+
+### Main controller module: Ai-M64P-32S
+
+The board's main controller is the `Ai-M64P-32S`, a module from Ai-Thinker's latest Ai-M64 series. It is built around the `BL616CL` chip, which handles offline phrase responses, cloud conversation and peripheral control.
+
+| Item | Specification |
+| --- | --- |
+| Chip | `BL616CL` |
+| Wireless | Wi-Fi 802.11 b/g/n/ax (Wi-Fi 6) + BLE 5.3 |
+| CPU | 32-bit RISC-V at 320MHz, with FPU / DSP |
+| Flash | 4 MB |
+| PSRAM | 4 MB |
+| SRAM | 388KB |
+| Package | SMD-40, 25.5 × 18 × 3.1 mm |
+| Interfaces | GPIO / UART / I2C / SPI / PWM / ADC / I2S / USB2.0 |
+| Low power | 90μA standby at DTIM10 |
+
+For full specifications, see [Ai-Thinker Documentation · Ai-M64 series modules](https://docs.ai-thinker.com/ai_m64/). Package dimensions are subject to the datasheet.
+
+![Figure 3 Resource diagram](https://image.lceda.cn/oshwhub/pullImage/850125f8b4c84f8f88b96cb0eecb9fbe.png)
+
+*Figure 3　AiPi-PalChatV3 resource diagram*
+
+## Hardware resources
+
+| Resource / Interface | What it connects | Typical use |
 | --- | --- | --- |
-| `Ai-Thinker-WiFi-BaiduRTC` | 主控固件源码 | [Ai-Thinker-AIoT/Ai-Thinker-WiFi-BaiduRTC](https://github.com/Ai-Thinker-AIoT/Ai-Thinker-WiFi-BaiduRTC) |
-| `Ai-Thinker-PalChatV3-AIoT-Board` | 扩展板源码 | [Ai-Thinker-AIoT/Ai-Thinker-PalChatV3-AIoT-Board](https://github.com/Ai-Thinker-AIoT/Ai-Thinker-PalChatV3-AIoT-Board) |
+| 40P expansion header | Common IO (GPIO / I2C / SPI / UART / PWM / ADC) | Relays, sensors, displays, motors |
+| Type-C power port | Power input | Flashing and debugging |
+| Function-expansion Type-C port | USB host | External USB devices |
+| 3.5mm audio jack | Headphones or an external speaker | Audio monitoring and debugging |
+| Speaker/microphone connector | Speaker and microphone | Conversation and voice playback |
+| Lithium-battery power | External lithium battery | Portable applications |
+| 2×4 debug header | UART / flashing / debugging | Development and logs |
 
-克隆本仓库时一并拉取子模块：
+![Figure 4 40P pinout](https://image.lceda.cn/oshwhub/pullImage/ef5152a25f9c47d5b495baf42d40396d.png)
+
+*Figure 4　40P expansion header pinout*
+
+## Example use cases
+
+| Device | Offline · local phrases | Online · cloud understanding |
+| --- | --- | --- |
+| Light | `打开灯光` (turn on the light) / `关闭灯光` (turn off the light) | Turn the light on / Switch off the light |
+| Air conditioner | `打开空调` (turn on the AC) / `关闭空调` (turn off the AC) / `制冷模式` (cooling mode) / `制热模式` (heating mode) | Turn on the air conditioner for me / Turn it off |
+| Curtains | `打开窗帘` (open the curtains) / `关闭窗帘` (close the curtains) | Open the curtains / Close the curtains |
+| Socket | `打开插座` (turn on the socket) | Switch off the socket |
+
+### Additional cloud capabilities
+
+| Capability | What you can say | Range |
+| --- | --- | --- |
+| Parameter adjustment | Set the air conditioner to 26 °C | AC: 16–30 °C; volume: 0–100; fan: levels 1–5 |
+| State queries | Is the light on? What temperature is the air conditioner set to? | Current device state |
+| Natural conversation | Placed on a desk, it supports follow-up questions and casual chat | Weather, stories, music |
+
+![Figure 5 System diagram](https://image.lceda.cn/oshwhub/pullImage/d2648108f83b4afd9c37c768d9e847fc.png)
+
+*Figure 5　Offline/online voice-control flow*
+
+## Development and peripheral integration
+
+The board's `Ai-M64P-32S` main controller has exposed its commonly used IOs on the 40P expansion header. Relays, sensors, motors and displays can connect directly to the controller pins; the board handles both understanding and driving, and the control logic runs in the main controller firmware.
+
+> **Driven directly by the main controller**: saves the cost and resources of an extra MCU. The signal path is short — once a phrase or intent is recognized, control is executed immediately, and the control logic shares the same main controller as voice processing.
+
+If your project already has a mature MCU control solution, you can keep the existing control logic unchanged. The board converts recognized intents into control commands and sends them over UART; your MCU drives the peripherals and returns their status, with no need to re-debug the voice side.
+
+> **Bring your own MCU**: existing control logic does not need to be rewritten and the voice side does not need to be debugged again — existing solutions upgrade smoothly.
+
+### Connecting your MCU: emMCP
+
+![Figure 6 emMCP principle diagram](https://image.lceda.cn/oshwhub/pullImage/2c00e479275746ef9fec7deb541e7828.png)
+
+*Figure 6　emMCP principle diagram*
+
+**AiPi-PalChatV3 → your MCU**: after intent recognition, control commands are sent over UART.
+
+```json
+{
+  "role": "AI board",
+  "msgType": "mcp_set",
+  "tools": "air_conditioner",
+  "data": { "cmd": "temp_up", "cmd_id": 6 }
+}
+```
+
+Here `tools` is the device name, `data.cmd` is the action, and `data.cmd_id` is the command ID, for easier logging and validation.
+
+**Your MCU → AiPi-PalChatV3**: return the execution result.
+
+```text
+mcp-responsive {"role":"MCU","msgType":"status","data":"true"}
+```
+
+| Response | Board action |
+| --- | --- |
+| `data` is `true` | Plays a confirmation prompt |
+| `data` is `false` | Plays a failure prompt |
+| No response within 5 seconds | Treated as a timeout; plays a failure prompt |
+
+## Software and provisioning
+
+![Figure 7 Provisioning process](https://image.lceda.cn/oshwhub/pullImage/766eed445eff4854b4479fa949d43b1a.png)
+
+*Figure 7　Network provisioning flow*
+
+## Open source
+
+| Resource | Location |
+| --- | --- |
+| Firmware source (submodule `Ai-Thinker-WiFi-BaiduRTC/`) | [Ai-Thinker-AIoT / Ai-Thinker-WiFi-BaiduRTC](https://github.com/Ai-Thinker-AIoT/Ai-Thinker-WiFi-BaiduRTC) |
+| Extension board source (submodule `Ai-Thinker-PalChatV3-AIoT-Board/`) | [Ai-Thinker-AIoT / Ai-Thinker-PalChatV3-AIoT-Board](https://github.com/Ai-Thinker-AIoT/Ai-Thinker-PalChatV3-AIoT-Board) |
+| emMCP library | [Ai-Thinker-AIoT / emMCP](https://docs.ai-thinker.com/uart_mcp/emMCP.html) |
+
+Clone the repository together with its submodules:
 
 ```sh
 git clone --recursive https://github.com/Ai-Thinker-AiPi/AiPi-PalChatV3.git
 ```
 
-已经克隆过本仓库时，在仓库根目录执行：
+If you have already cloned the repository, run the following from its root:
 
 ```sh
 git submodule update --init --recursive
 ```
 
-> **Windows 用户提示**：固件子模块包含较长路径，如果 `git clone` 时遇到 `Filename too long`，请先执行 `git config --global core.longpaths true`。
+> [!NOTE]
+> The firmware submodule contains long paths. On Windows, if `git clone` fails with `Filename too long`, run `git config --global core.longpaths true` first.
+
+## License
+
+Released under the [MIT License](LICENSE).
