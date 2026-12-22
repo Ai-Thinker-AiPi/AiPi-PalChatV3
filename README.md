@@ -11,7 +11,7 @@
 <p align="center"><em>Smart AI offline/online voice-control development board</em></p>
 
 <p align="center">
-  <a href="https://github.com/Ai-Thinker-AiPi/AiPi-PalChatV3"><img src="docs/badge-source-en.svg" alt="Source Code"></a>
+  <a href="https://github.com/Ai-Thinker-AiPi/AiPi-PalChatV3"><img src="docs/badge-source.svg" alt="开源工程"></a>
   <a href="https://docs.ai-thinker.com/en/aipi-palchatv3/"><img src="docs/badge-docs-en.svg" alt="Official Docs"></a>
 </p>
 
