@@ -27,13 +27,13 @@ AiPi-PalChatV3 是一块智能 AI 离在线语音控制开发板。
 - **联网对话**：整句交给云端理解，可带参数调节、可查询状态。
 - **二次开发**：主控为 `Ai-M64P-32S`，常用 IO 已引出，可直接开发。
 
-![离线词表构成](docs/offline-vocabulary.webp)
+![离线词表构成](docs/offline-vocabulary.zh.webp)
 
 41 条识别词分为唤醒词、配网词与 39 条控制词，控制词覆盖 12 类设备。
 
 ## 二、硬件概览
 
-![AiPi-PalChatV3 尺寸标注图](docs/board-dimensions.webp)
+![AiPi-PalChatV3 尺寸标注图](docs/board-dimensions.zh.webp)
 
 | 项目 | 内容 |
 |---|---|
@@ -59,7 +59,7 @@ AiPi-PalChatV3 是一块智能 AI 离在线语音控制开发板。
 
 完整参数见 [安信可文档中心 · Ai-M64 系列模组专题](https://docs.ai-thinker.com/ai_m64/)；封装尺寸以规格书为准。
 
-![AiPi-PalChatV3 资源标注图](docs/resource-map.webp)
+![AiPi-PalChatV3 资源标注图](docs/resource-map.zh.webp)
 
 ## 三、硬件资源
 
@@ -73,7 +73,7 @@ AiPi-PalChatV3 是一块智能 AI 离在线语音控制开发板。
 | 锂电池供电 | 外接锂电池 | 移动便携场景 |
 | 2×4 调试座 | 串口 / 烧录 / 调试 | 二次开发、日志 |
 
-![40P 扩展排针引脚图](docs/pinout-40p.webp)
+![40P 扩展排针引脚图](docs/pinout-40p.zh.webp)
 
 ## 四、应用场景示例
 
@@ -92,7 +92,7 @@ AiPi-PalChatV3 是一块智能 AI 离在线语音控制开发板。
 | 查询状态 | 灯是不是开着、空调现在多少度 | 设备当前状态 |
 | 自然表述 | 置于桌面，可连续追问、闲聊 | 天气、故事、音乐 |
 
-![离在线语音控制链路示意图](docs/voice-control-flow.webp)
+![离在线语音控制链路示意图](docs/voice-control-flow.zh.webp)
 
 ## 五、二次开发与外设接入
 
@@ -106,7 +106,7 @@ AiPi-PalChatV3 是一块智能 AI 离在线语音控制开发板。
 
 **接入你的 MCU：emMCP。**
 
-![emMCP 原理简图](docs/emmcp-overview.webp)
+![emMCP 原理简图](docs/emmcp-overview.zh.webp)
 
 **AiPi-PalChatV3 → 你的 MCU。** 意图识别完成后串口下发控制指令。
 
@@ -135,7 +135,7 @@ mcp-responsive {"role":"MCU","msgType":"status","data":"true"}
 
 ## 六、软件与配网
 
-![配网过程示意图](docs/provisioning-flow.webp)
+![配网过程示意图](docs/provisioning-flow.zh.webp)
 
 ## 七、仓库结构
 
