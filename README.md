@@ -207,3 +207,5 @@ git clone --recursive https://github.com/Ai-Thinker-AiPi/AiPi-PalChatV3.git
 ```sh
 git submodule update --init --recursive
 ```
+
+> **Windows 用户提示**：固件子模块包含较长路径，如果 git clone 时遇到 Filename too long，请先执行 `git config --global core.longpaths true`。
